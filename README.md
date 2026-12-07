@@ -2102,3 +2102,4 @@ Projects that use Cython wont count the whole Cython on the LoC, so we wont neit
 :star: [@vibeviber333](https://github.com/vibeviber333 '2026-11-19')	
 :star: [@italanchan](https://github.com/italanchan '2026-11-19')	
 :star: [@aReddy00](https://github.com/aReddy00 '2026-11-21')	
+:star: [@gusinistro](https://github.com/gusinistro '2026-12-07')	
